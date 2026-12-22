@@ -1,0 +1,32 @@
+:root{--bg:#0e1440;--surface:#f7f8ff;--ink:#161a3a;--accent:#5b4cf0;--glow:#5ee6d0}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font-family:Sora,system-ui,sans-serif;min-height:100vh;color:#fff;line-height:1.6;
+  background:radial-gradient(circle at 20% 20%,#2b2a86,var(--bg) 65%) fixed}
+#net{position:fixed;inset:0;z-index:-1}
+.shell{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:center;max-width:1040px;min-height:100vh;margin:auto;padding:2rem}
+.brand{color:var(--glow);font-weight:600}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.15;margin:.5rem 0 1rem}
+h2{font-size:1.15rem;margin-bottom:1rem}
+.panel{background:var(--surface);color:var(--ink);border-radius:20px;padding:1.75rem}
+label{display:block;font-size:.85rem;margin:.8rem 0 .3rem}
+input{width:100%;font:inherit;padding:.7rem .9rem;border:1px solid #c7caea;border-radius:10px}
+:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+button{font:inherit;cursor:pointer;border-radius:10px;padding:.7rem 1rem;border:1px solid currentColor;background:none;color:inherit}
+.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button:disabled{opacity:.6;cursor:wait}
+#loginForm>button{width:100%;margin-top:.6rem}
+.row{display:flex;gap:.5rem}
+#msg{color:#b3163f;min-height:1.6rem;margin-top:.5rem;font-size:.9rem}
+.hint{color:#8a5a00;font-size:.85rem}
+.dash{max-width:1040px;margin:auto;padding:2rem 2rem 6rem}
+.dash header{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1.5rem}
+li{list-style:none;padding:.6rem 0;border-bottom:1px solid #dfe1f5}
+progress{width:100%;accent-color:var(--accent)}
+#novaBtn{position:fixed;right:1.25rem;bottom:1.25rem}
+#nova{position:fixed;right:1.25rem;bottom:5rem;width:min(360px,calc(100% - 2.5rem));box-shadow:0 20px 50px #0006}
+#log{height:260px;overflow-y:auto;margin-bottom:.75rem;font-size:.9rem}
+#log p{padding:.5rem .8rem;border-radius:12px;margin-bottom:.5rem;background:#e6e8ff}
+#log p.me{background:var(--accent);color:#fff;margin-left:3rem}
+@media(max-width:760px){.shell{grid-template-columns:1fr;gap:2rem}}
