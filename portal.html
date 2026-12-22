@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexora University | Student Portal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="net" aria-hidden="true"></canvas>
+
+  <main id="loginView" class="shell">
+    <section class="intro">
+      <p class="brand"><a href="index.html" style="color:inherit">Nexora University</a></p>
+      <h1 id="greeting">Welcome back</h1>
+      <p>Your classes, grades and deadlines in one place, with Nova to help you find them.</p>
+    </section>
+
+    <form id="loginForm" class="panel" novalidate>
+      <h2>Student sign in</h2>
+      <label for="sid">Student ID</label>
+      <input id="sid" autocomplete="username" placeholder="NU-2026-0001">
+      <label for="pw">Password</label>
+      <div class="row">
+        <input id="pw" type="password" autocomplete="current-password">
+        <button type="button" id="toggle" class="ghost">Show</button>
+      </div>
+      <p id="caps" class="hint" hidden>Caps Lock is on.</p>
+      <p id="msg" role="alert"></p>
+      <button id="submit" class="primary">Sign in</button>
+      <button type="button" id="demo" class="ghost">Fill demo account</button>
+    </form>
+  </main>
+
+  <main id="dashView" class="dash" hidden>
+    <header>
+      <h1 id="hello"></h1>
+      <button id="logout" class="ghost">Sign out</button>
+    </header>
+    <p id="summary"></p>
+    <div class="grid">
+      <section class="panel"><h2>Today's classes</h2><ul id="classes"></ul></section>
+      <section class="panel"><h2>Deadlines</h2><ul id="tasks"></ul></section>
+      <section class="panel"><h2>Course progress</h2><div id="progress"></div></section>
+    </div>
+  </main>
+
+  <button id="novaBtn" class="primary" aria-expanded="false">Ask Nova</button>
+  <aside id="nova" class="panel" hidden aria-label="Nova assistant">
+    <div id="log" aria-live="polite"></div>
+    <form id="chat" class="row">
+      <input id="q" aria-label="Question for Nova" placeholder="Ask about login, classes…">
+      <button class="primary">Send</button>
+    </form>
+  </aside>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
